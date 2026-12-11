@@ -371,7 +371,7 @@ Wolf, Reva, and Kou Huaiyu. “Cosmic Jokes and Tangerine Flake: Translating And
 
 [^n22]: Rachel Boate, “Fernand Léger (1881–1955),” The Metropolitan Museum of Art, May 1, 2018, accessed December 10, 2026, https://www.metmuseum.org/essays/fernand-leger-1881-1955; Arnason and Mansfield, “European Responses to Cubism,” 212–13.
 
-[^n23]: The Metropolitan Museum of Art, “Study for ‘Mechanical Elements.’,” accessed December 10, 2026, https://www.metmuseum.org/art/collection/search/485816.
+[^n23]: The Metropolitan Museum of Art, “Study for ‘Mechanical Elements,’” accessed December 10, 2026, https://www.metmuseum.org/art/collection/search/485816.
 
 [^n24]: The Metropolitan Museum of Art, “Newsboy asleep on stairs with papers, Jersey City, New Jersey,” accessed December 10, 2026, https://www.metmuseum.org/art/collection/search/283260; Wikimedia Commons, “File: Newsboy asleep on stairs with papers, Jersey City, New Jersey MET DT221415.jpg,” accessed December 10, 2026, https://commons.wikimedia.org/wiki/File:Newsboy_asleep_on_stairs_with_papers,_Jersey_City,_New_Jersey_MET_DT221415.jpg.
 

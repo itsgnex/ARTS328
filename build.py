@@ -6,7 +6,7 @@ from pathlib import Path
 from collections import defaultdict
 
 root = Path(__file__).parent
-out = root / "dist"
+out = root / "docs"
 source = (root / "content.md").read_text()
 images = json.loads((root / "image-data.json").read_text())
 decor = json.loads((root / "decor.json").read_text())

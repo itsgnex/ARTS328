@@ -4,4 +4,4 @@
 
 [Visit the exhibition](https://itsgnex.github.io/ARTS328/)
 
-GitHub Pages serves the static site from `main` → `/docs`. To edit the catalogue, update `content.md`, then run `python3 build.py` from the repository root and commit the rebuilt pages. The museum records, image credits, and bibliography are part of the exhibition.
+GitHub Pages serves the static site from `main` → `/docs`. To edit the catalogue, update `content.md`, then run `python3 build.py` from the repository root and commit the rebuilt `docs/` pages. The museum records, image credits, and bibliography are part of the exhibition.
