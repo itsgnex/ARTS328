@@ -1,0 +1,102 @@
+{
+  "01": {
+    "file": "images/01.jpg",
+    "source": "https://www.metmuseum.org/art/collection/search/436095",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York. Public domain, Met Open Access (CC0).",
+    "alt": "A nursing mother, an older woman with a basket, and a sleeping boy sit before a crowd in a dim railway carriage.",
+    "originalWidth": 4000,
+    "originalHeight": 2915,
+    "width": 1800,
+    "height": 1312
+  },
+  "02": {
+    "file": "images/02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Railroad_Bridge_over_the_Marne_at_Joinville_MET_DT3118.jpg",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York, via Wikimedia Commons. CC0 1.0.",
+    "alt": "An arched bridge crosses a sunlit river between green banks under broken clouds. The reproduction includes the carved frame.",
+    "originalWidth": 3797,
+    "originalHeight": 3253,
+    "width": 1800,
+    "height": 1542
+  },
+  "03": {
+    "file": "images/03.jpg",
+    "source": "https://www.metmuseum.org/art/collection/search/388813",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York. Public domain, Met Open Access (CC0).",
+    "alt": "A horse-drawn car passes between columns under an elevated deck on Broadway. Another car and a pedestrian crossing appear above street level.",
+    "originalWidth": 1955,
+    "originalHeight": 1404,
+    "width": 1800,
+    "height": 1292
+  },
+  "04": {
+    "file": "images/04.jpg",
+    "source": "https://www.metmuseum.org/art/collection/search/485540",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York. Public domain, Met Open Access (CC0).",
+    "alt": "A bronze figure steps forward on two raised footings. Blade-like surfaces sweep backward from the legs and torso.",
+    "originalWidth": 2978,
+    "originalHeight": 3722,
+    "width": 1440,
+    "height": 1800
+  },
+  "05": {
+    "file": "images/05.png",
+    "source": "https://commons.wikimedia.org/wiki/File:Mechanical_Elements.png",
+    "rights": "Image via Wikimedia Commons, which identifies this reproduction of the Met painting as public domain. Available resolution: 391 × 600 pixels.",
+    "alt": "Overlapping red, green, blue, black, and cream shapes fill a tall canvas. Rounded bands meet gridded and striped forms.",
+    "originalWidth": 391,
+    "originalHeight": 600,
+    "width": 391,
+    "height": 600
+  },
+  "06": {
+    "file": "images/06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Newsboy_asleep_on_stairs_with_papers,_Jersey_City,_New_Jersey_MET_DT221415.jpg",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York, via Wikimedia Commons. CC0 1.0.",
+    "alt": "A child curls on an indoor stone stair with papers against the wall. The staircase cuts diagonally across the photograph.",
+    "originalWidth": 3811,
+    "originalHeight": 2615,
+    "width": 1800,
+    "height": 1235
+  },
+  "07": {
+    "file": "images/07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Steamfitter_MET_DP164573.jpg",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York, via Wikimedia Commons. CC0 1.0.",
+    "alt": "A worker bends into the circular opening of an industrial pump, gripping a wrench with both hands.",
+    "originalWidth": 2879,
+    "originalHeight": 3455,
+    "width": 1500,
+    "height": 1800
+  },
+  "08": {
+    "file": "images/08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Machinery_MET_DP234201.jpg",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York, via Wikimedia Commons. CC0 1.0.",
+    "alt": "Red and gray curved forms overlap a tall gridded structure. A pale pipe bends upward at the right.",
+    "originalWidth": 3183,
+    "originalHeight": 3863,
+    "width": 1483,
+    "height": 1800
+  },
+  "09": {
+    "file": "images/09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Charles_Sheeler_%22Industrial_Series_No._1%22_2012_394v1.jpg",
+    "rights": "Shown here is a second impression of this lithograph, Crystal Bridges Museum of American Art, Bentonville, Arkansas, 2012.394. Photograph by Edward C. Robison III. Wikimedia Commons identifies this reproduction as public domain in the United States. The selected Met impression is 66.593.",
+    "alt": "A crane rises over a line of railcars. A canal separates the train from pale industrial buildings and a tall smokestack.",
+    "width": 1080,
+    "height": 801,
+    "originalWidth": 1080,
+    "originalHeight": 801
+  },
+  "10": {
+    "file": "images/10.jpg",
+    "source": "https://www.metmuseum.org/art/collection/search/488132",
+    "rights": "Image courtesy of The Metropolitan Museum of Art, New York. Public domain, Met Open Access (CC0).",
+    "alt": "A figure passes a rough fence in the foreground. Low buildings, poles, and smokestacks stand beyond it in this black-and-white reproduction.",
+    "originalWidth": 642,
+    "originalHeight": 376,
+    "width": 642,
+    "height": 376
+  }
+}
